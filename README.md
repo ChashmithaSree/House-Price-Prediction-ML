@@ -49,6 +49,9 @@ The project demonstrates the complete Machine Learning workflow from data prepro
 * Evaluated model performance using Mean Absolute Error (MAE).
 * Predicted house prices for new house configurations.
 
+ ## Visualization
+ <img width="598" height="455" alt="download" src="https://github.com/user-attachments/assets/cfb68312-78dc-46cf-82b0- 162bec533dc2" />
+
 ## Future Improvements
 
 * Use larger real-world datasets
