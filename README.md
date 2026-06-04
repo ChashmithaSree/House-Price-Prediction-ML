@@ -50,7 +50,8 @@ The project demonstrates the complete Machine Learning workflow from data prepro
 * Predicted house prices for new house configurations.
 
  ## Visualization
- <img width="598" height="455" alt="download" src="https://github.com/user-attachments/assets/cfb68312-78dc-46cf-82b0- 162bec533dc2" />
+ <img width="598" height="455" alt="download" src="https://github.com/user-attachments/assets/2fa9fda4-fa08-4087-98a8-331cc354336d" />
+
 
 ## Future Improvements
 
